@@ -1,0 +1,85 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #F3F2EC;
+
+}
+.container{
+    display: flex;
+    gap: 20px;
+}
+.card{
+    width: 280px;
+    height: 420px;
+    background-color: rgb(239, 242, 244);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+}
+.card img{
+    width: 100%;
+    object-fit: cover;
+    height: 180px;
+    padding: 30px;
+    background-color: white;
+}
+
+.content{
+    padding: 10px;
+}
+.content h1{
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+.content p{
+    margin-bottom: 20px;
+}
+.content p.price{
+    display: flex;
+    gap: 50px;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+.content p.price{
+    color: #FF714B;
+    font-weight: bold;
+}
+.content span.startPrice{
+    color: white;
+    background-color: #FF714B;
+    padding: 2px 12px;
+    border-radius: 15px;
+    font-size: 16px;
+}
+
+.content .btn{
+    text-align: center;
+    
+}
+.content button{
+    padding: 10px 40px;
+    border: none;
+    outline: none;
+    background-color: white;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    margin-top: 10px;
+}
+
+.content button:hover{
+    background-color: #FF714B;
+    color: white;
+    transform: scale(1.05);
+}
